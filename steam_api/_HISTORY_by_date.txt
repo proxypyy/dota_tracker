@@ -79,3 +79,5 @@
 247060 - Dota 2 Experimental Server | [v] 7526 => 7527 | 2026-11-29 05:18:48 (UTC+3)
 247040 - Dota 2 Experimental | [v] 7527 => 7529 | 2026-11-29 13:35:22 (UTC+3)
 247060 - Dota 2 Experimental Server | [v] 7527 => 7529 | 2026-11-29 13:35:23 (UTC+3)
+247040 - Dota 2 Experimental | [v] 7529 => 7530 | 2026-11-29 21:51:05 (UTC+3)
+247060 - Dota 2 Experimental Server | [v] 7529 => 7530 | 2026-11-29 21:51:06 (UTC+3)
